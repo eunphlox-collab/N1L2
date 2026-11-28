@@ -6692,9 +6692,9 @@ function Library:CreateWindow(...)
     })
 
     local shadow = Instance.new("UIShadow")
-    shadow.BlurRadius = UDim.new(0, 45)
+    shadow.BlurRadius = UDim.new(0, 50)
     shadow.Color = Library.AccentColor
-    shadow.Transparency = 0
+    shadow.Transparency = 0.2
     shadow.Parent = Inner
 
     Library:AddToRegistry(shadow, {
